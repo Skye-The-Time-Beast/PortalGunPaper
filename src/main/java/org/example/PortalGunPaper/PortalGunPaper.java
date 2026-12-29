@@ -1,4 +1,4 @@
-package com.example.paperplugin;
+package org.example.PortalGunPaper;
 
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
