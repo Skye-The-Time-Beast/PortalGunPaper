@@ -1,4 +1,4 @@
-package com.example.PortalGunPaper;
+package org.example.PortalGunPaper;
 
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
@@ -9,6 +9,7 @@ public final class PortalGunPaper extends JavaPlugin implements Listener {
     @Override
     public void onEnable() {
         this.getServer().getPluginManager().registerEvents(this, this);
+        this.getServer().getPluginManager().registerEvents(new Events(), this);
     }
 
     @EventHandler
