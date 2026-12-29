@@ -13,6 +13,6 @@ public final class PortalGunPaper extends JavaPlugin implements Listener {
 
     @EventHandler
     public void onPlayerJoin(PlayerJoinEvent event) {
-        event.getPlayer().sendPlainMessage("Hello " + event.getPlayer().getName() + ", do /rebuild to pull latest version from github and restart server.");
+        event.getPlayer().sendPlainMessage("this is a test of the branch switch!");
     }
 }
