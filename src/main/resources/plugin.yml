@@ -1,4 +1,4 @@
 name: PortalGunPaper
 version: "1.0-SNAPSHOT"
-main: com.example.paperplugin.PortalGunPaper
+main: com.example.PortalGunPaper.PortalGunPaper
 api-version: "1.21"
